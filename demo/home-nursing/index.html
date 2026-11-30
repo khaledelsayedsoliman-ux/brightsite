@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cedar Home Nursing | Skilled Nursing Care at Home (Sample Site)</title>
+<meta name="description" content="Sample website concept: licensed nurses providing wound care, medication support, post-hospital recovery and elder care at home.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e5c63">
+<style>
+:root{--teal:#0e5c63;--teal2:#14808a;--mint:#e7f4f2;--ink:#12292c;--mute:#52696c;--line:#d5e5e3;--warm:#f6a04d}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--ink);line-height:1.65;background:#fff;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.bar{background:#0a3f44;color:#cfe9e6;font-size:.8rem;text-align:center;padding:7px 14px}
+.bar a{color:#fff;text-decoration:underline}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--teal)}
+.logo svg{width:30px;height:30px}
+nav.l{display:flex;gap:24px;font-size:.92rem;font-weight:600;color:var(--mute)}nav.l a:hover{color:var(--teal)}
+.btn{display:inline-block;background:var(--teal);color:#fff;font-weight:700;padding:13px 24px;border-radius:12px;font-size:.98rem;transition:transform .15s,background .15s}
+.btn:hover{background:var(--teal2);transform:translateY(-2px)}
+.btn.o{background:#fff;color:var(--teal);border:2px solid var(--teal)}.btn.o:hover{background:var(--mint)}
+.btn.w{background:var(--warm);color:#2a1700}.btn.w:hover{background:#ffb468}
+.hero{background:linear-gradient(135deg,#0e5c63 0%,#14808a 60%,#2aa39a 100%);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-120px;top:-120px;width:520px;height:520px;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero:after{content:"";position:absolute;right:120px;bottom:-200px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.06)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding-top:76px;padding-bottom:76px}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:20px}
+h1{font-size:clamp(2.1rem,5vw,3.5rem);line-height:1.1;letter-spacing:-.02em}
+.hero p.s{margin:20px 0 30px;font-size:1.15rem;color:#dcf2ef;max-width:560px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.hero .row .btn.o{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.hero .row .btn.o:hover{background:rgba(255,255,255,.12)}
+.card-h{background:#fff;color:var(--ink);border-radius:20px;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.22)}
+.card-h h3{font-size:1.05rem;color:var(--teal);margin-bottom:14px}
+.card-h li{list-style:none;padding:10px 0 10px 32px;position:relative;border-top:1px solid var(--line);font-size:.95rem}
+.card-h li:before{content:"";position:absolute;left:0;top:13px;width:20px;height:20px;border-radius:50%;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 7' fill='none' stroke='%230e5c63' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.trust{background:var(--mint);border-bottom:1px solid var(--line)}
+.trust .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px;font-size:.92rem;color:var(--teal);font-weight:600}
+section{padding:80px 0}
+.k{color:var(--teal2);font-weight:700;letter-spacing:.14em;font-size:.74rem;text-transform:uppercase}
+h2{font-size:clamp(1.65rem,3.4vw,2.4rem);letter-spacing:-.015em;line-height:1.2;margin:8px 0 12px}
+.lead{color:var(--mute);max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:36px}
+.sv{border:1px solid var(--line);border-radius:18px;padding:26px;transition:box-shadow .2s,transform .2s;background:#fff}
+.sv:hover{box-shadow:0 14px 36px rgba(14,92,99,.12);transform:translateY(-3px)}
+.ic{width:46px;height:46px;border-radius:12px;background:var(--mint);display:grid;place-items:center;margin-bottom:14px}
+.ic svg{width:24px;height:24px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sv h3{font-size:1.08rem;margin-bottom:6px}.sv p{color:var(--mute);font-size:.94rem}
+.band{background:#f5faf9}
+.steps .sv{position:relative;padding-top:56px}.steps .n{position:absolute;top:18px;left:24px;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;text-align:center;line-height:30px;font-weight:800;font-size:.9rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.quote{background:var(--teal);color:#fff;border-radius:22px;padding:34px}
+.quote p{font-size:1.15rem;line-height:1.55}.quote small{display:block;margin-top:14px;color:#bfe3df}
+details{border-bottom:1px solid var(--line);padding:17px 0}summary{cursor:pointer;font-weight:600;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:"+";float:right;color:var(--teal2);font-size:1.3rem;line-height:1}details[open] summary:after{content:"\2212"}details p{color:var(--mute);margin-top:9px;max-width:680px}
+.contact{background:linear-gradient(135deg,#0e5c63,#14808a);color:#fff;border-radius:26px;padding:48px 36px;text-align:center}
+.contact p{color:#dcf2ef;margin:12px auto 24px;max-width:540px}
+.contact .tel{display:block;font-size:2rem;font-weight:800;margin:6px 0 20px}
+footer{padding:30px 0 90px;color:var(--mute);font-size:.84rem;text-align:center}
+.sticky{display:none}.sm{display:none}.logo{white-space:nowrap}#services .grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+@media(max-width:860px){.lg{display:none}.sm{display:inline}.logo{font-size:1rem}nav.l{display:none}.hero .wrap{grid-template-columns:1fr;padding-top:52px;padding-bottom:52px}.two{grid-template-columns:1fr}section{padding:56px 0}
+.nav .btn{padding:10px 16px;font-size:.88rem}
+.sticky{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;background:var(--warm);color:#2a1700;font-weight:800;padding:15px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25)}}
+</style>
+</head>
+<body>
+<div class="bar">Sample website concept by <a href="https://brightsite.dpdns.org">BrightSite</a>. Cedar Home Nursing is a fictional business. Details are placeholders.</div>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0e5c63"/><path d="M16 7v18M7 16h18" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>Cedar Home Nursing</a>
+<nav class="l"><a href="#services">Services</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:+15550100123"><span class="lg">Call (555) 010-0123</span><span class="sm">Call</span></a></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div><span class="eyebrow">Licensed nurses. At home. On your schedule.</span>
+<h1>Skilled nursing care in the comfort of home.</h1>
+<p class="s">Wound care, medication support, recovery after hospital stays and ongoing care for older adults, delivered by registered nurses who take the time to listen.</p>
+<div class="row"><a class="btn w" href="#contact">Book a free home assessment</a><a class="btn o" href="#services">See our services</a></div></div>
+<div class="card-h"><h3>What your first visit covers</h3><ul>
+<li>A calm, unhurried assessment at home</li>
+<li>A written care plan in plain language</li>
+<li>Medication and safety review</li>
+<li>A named nurse for your family</li></ul></div>
+</div></div>
+
+<div class="trust"><div class="wrap"><span>Registered nurses</span><span>Same-week starts, where possible</span><span>Family updates after each visit</span><span>Evening and weekend visits</span></div></div>
+
+<section id="services"><div class="wrap">
+<div class="k">Services</div><h2>Care that fits around daily life</h2>
+<p class="lead">Every plan is built around the person, agreed with the family and reviewed regularly.</p>
+<div class="grid">
+<div class="sv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7z"/><path d="M9 12h6M12 9v6"/></svg></div><h3>Wound and post-surgery care</h3><p>Dressing changes, monitoring healing and clear guidance for family members.</p></div>
+<div class="sv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="6" rx="3"/><path d="M12 9v6"/></svg></div><h3>Medication support</h3><p>Setting up routines, checking doses and watching for side effects.</p></div>
+<div class="sv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></div><h3>Chronic condition monitoring</h3><p>Regular checks of blood pressure, blood sugar and symptoms, shared with your doctor.</p></div>
+<div class="sv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></div><h3>Recovery after hospital</h3><p>A safe, supported return home with a plan for the first weeks.</p></div>
+<div class="sv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-4 3-6 7-6s7 2 7 6"/></svg></div><h3>Elder care</h3><p>Gentle, dignified nursing support that helps people stay independent at home.</p></div>
+<div class="sv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg></div><h3>Family guidance</h3><p>Practical training so relatives feel confident with day-to-day care.</p></div>
+</div></div></section>
+
+<section class="band" id="how"><div class="wrap">
+<div class="k">How it works</div><h2>Starting care takes four simple steps</h2>
+<div class="grid steps">
+<div class="sv"><span class="n">1</span><h3>Call or send a message</h3><p>Tell us about the person and what help is needed.</p></div>
+<div class="sv"><span class="n">2</span><h3>Free home assessment</h3><p>A nurse visits, listens and checks what support makes sense.</p></div>
+<div class="sv"><span class="n">3</span><h3>Your care plan</h3><p>You receive a clear written plan and visit schedule.</p></div>
+<div class="sv"><span class="n">4</span><h3>Regular visits and updates</h3><p>The same nurse where possible, with updates to the family.</p></div>
+</div></div></section>
+
+<section><div class="wrap two">
+<div><div class="k">Our approach</div><h2>Clinical skill, with time to be kind</h2><p class="lead">Good care is more than tasks on a list. Our nurses are never rushed, and every family has one named person to call.</p><div class="row" style="margin-top:24px"><a class="btn" href="#contact">Talk to a nurse</a></div></div>
+<div class="quote"><p>&ldquo;Sample testimonial text goes here. A real client quote would replace this placeholder.&rdquo;</p><small>Placeholder, family member</small></div>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap" style="max-width:820px">
+<div class="k">FAQ</div><h2>Common questions</h2>
+<details><summary>Who provides the care?</summary><p>Licensed registered nurses. A real clinic would list its licence and insurance details here.</p></details>
+<details><summary>Do I need a doctor's referral?</summary><p>Some services do, some do not. We explain what applies to your situation during the first call.</p></details>
+<details><summary>How fast can care start?</summary><p>We aim to book the free assessment within a few days and begin visits soon after.</p></details>
+<details><summary>What areas do you cover?</summary><p>Greenfield and nearby towns. A real clinic would list its exact service area here.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact">
+<h2>Book your free home assessment</h2>
+<p>Call us, or send a short message and we will reply the same day.</p>
+<a class="tel" href="tel:+15550100123">(555) 010-0123</a>
+<div class="row" style="justify-content:center"><a class="btn w" href="mailto:care@example.com?subject=Home%20assessment%20request">Email us</a><a class="btn o" style="color:#fff;border-color:#fff" href="tel:+15550100123">Call now</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">Cedar Home Nursing is a fictional sample business. Website concept by <a href="https://brightsite.dpdns.org" style="text-decoration:underline">BrightSite</a>.</div></footer>
+<a class="sticky" href="tel:+15550100123">Call (555) 010-0123</a>
+</body></html>
